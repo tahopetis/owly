@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+ci/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+vendor/
+go.sum
+.cache
